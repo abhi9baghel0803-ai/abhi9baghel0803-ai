@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I'm Abhinav Singh 👋
 
-<!--
-**abhi9baghel0803-ai/abhi9baghel0803-ai** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### CSE (Data Science) Student | Aspiring Developer
 
-Here are some ideas to get you started:
+- 🎓 Learning Computer Science
+- 💻 Exploring Python, C++ and Java
+- 🧠 Practicing Data Structures & Algorithms
+- 🚀 Building projects and learning new technologies
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Languages & Tools
+- Python
+- C++
+- Java
+- Git & GitHub
+- VS Code
+
+### 🎯 2026 Goals
+- Strengthen DSA fundamentals
+- Build real-world projects
+- Improve problem-solving skills
+- Contribute to open source
+
+
