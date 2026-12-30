@@ -14,7 +14,7 @@
 - Git & GitHub
 - VS Code
 
-### 🎯 2026 Goals
+### 🎯 2027 Goals
 - Strengthen DSA fundamentals
 - Build real-world projects
 - Improve problem-solving skills
